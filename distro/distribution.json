@@ -114,9 +114,29 @@
           "name": "SWGame 모드",
           "type": "FabricMod",
           "artifact": {
-            "size": 2280655,
-            "MD5": "cc6a508455359afffb02264394315a89",
+            "size": 2285802,
+            "MD5": "aa5df17aef72dde137244f9dd16eac24",
             "url": "https://raw.githubusercontent.com/anaf-4/swgame-launcher/main/distro/files/mods/swgame-mod-0.1.0.jar"
+          }
+        },
+        {
+          "id": "de.maxhenkel.voicechat:voicechat-fabric:2.6.28+26.4",
+          "name": "Simple Voice Chat",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 5642394,
+            "MD5": "62a633d0761cd2dde994a47dc25c785e",
+            "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/jIagR3Ed/voicechat-fabric-2.6.28%2B26.4.jar"
+          }
+        },
+        {
+          "id": "de.maxhenkel:simplevoiceanimations:1.3.3+26.4",
+          "name": "Simple Voice Animations",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 610099,
+            "MD5": "1394b8adafac32e50ee3fed4ae398b54",
+            "url": "https://cdn.modrinth.com/data/F1oVAMoc/versions/v1K8GrXx/simplevoiceanimations-fabric-1.3.3%2B26.4.jar"
           }
         }
       ]
