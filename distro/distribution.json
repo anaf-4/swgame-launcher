@@ -93,7 +93,7 @@
               "type": "VersionManifest",
               "artifact": {
                 "size": 2838,
-                "MD5": "b8a5ddc3c42670a974f6346538ac971f",
+                "MD5": "5c52b914ed17677f5a8d588827899808",
                 "url": "https://raw.githubusercontent.com/anaf-4/swgame-launcher/main/distro/files/versions/fabric-loader-0.20.1-26.4.json"
               }
             }
@@ -114,8 +114,8 @@
           "name": "SWGame 모드",
           "type": "FabricMod",
           "artifact": {
-            "size": 2298678,
-            "MD5": "ffc970374f38d7e5747ae6d15da662fe",
+            "size": 2299257,
+            "MD5": "7856be2a3b779cbf06630816e4200cce",
             "url": "https://raw.githubusercontent.com/anaf-4/swgame-launcher/main/distro/files/mods/swgame-mod-0.1.0.jar"
           }
         },
