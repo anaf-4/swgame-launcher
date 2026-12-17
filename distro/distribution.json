@@ -7,7 +7,7 @@
       "name": "SWGame",
       "description": "반야생 생활·경제·PvP 서버",
       "version": "1.0.0",
-      "address": "127.0.0.1:25565",
+      "address": "schsgame.kro.kr:25565",
       "minecraftVersion": "26.4",
       "mainServer": true,
       "autoconnect": true,
@@ -114,8 +114,8 @@
           "name": "SWGame 모드",
           "type": "FabricMod",
           "artifact": {
-            "size": 2285802,
-            "MD5": "aa5df17aef72dde137244f9dd16eac24",
+            "size": 2286597,
+            "MD5": "24e7f832af85e01a76314637e4d836e9",
             "url": "https://raw.githubusercontent.com/anaf-4/swgame-launcher/main/distro/files/mods/swgame-mod-0.1.0.jar"
           }
         },
