@@ -158,6 +158,27 @@
             "MD5": "1394b8adafac32e50ee3fed4ae398b54",
             "url": "https://cdn.modrinth.com/data/F1oVAMoc/versions/v1K8GrXx/simplevoiceanimations-fabric-1.3.3%2B26.4.jar"
           }
+        },
+        {
+          "id": "shaderpack",
+          "name": "Complementary Reimagined",
+          "type": "File",
+          "artifact": {
+            "size": 567666,
+            "MD5": "61c264649b99c8b419dba79ef213d5fd",
+            "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+            "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip"
+          }
+        },
+        {
+          "id": "iris-config",
+          "name": "Iris 첫 설정",
+          "type": "File",
+          "artifact": {
+            "size": 66,
+            "url": "https://raw.githubusercontent.com/anaf-4/swgame-launcher/main/distro/files/config/iris.properties",
+            "path": "config/iris.properties"
+          }
         }
       ]
     }
