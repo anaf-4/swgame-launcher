@@ -114,8 +114,8 @@
           "name": "SWGame 모드",
           "type": "FabricMod",
           "artifact": {
-            "size": 2319740,
-            "MD5": "d7475910bf03f0f42c6beabee85c7434",
+            "size": 2323224,
+            "MD5": "8360802ff37b0726e0ea48f0de07157b",
             "url": "https://raw.githubusercontent.com/anaf-4/swgame-launcher/main/distro/files/mods/swgame-mod-0.1.0.jar"
           }
         },
