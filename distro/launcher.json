@@ -1,7 +1,7 @@
 {
-  "version": "2.3.4",
-  "url": "https://github.com/anaf-4/swgame-launcher/releases/download/v2.3.4/SWGame-Launcher.exe",
-  "sha256": "15355fd92c85a2bd08893c96aa6c0607285536137562be43bc7e0bc3baf72a8f",
-  "setup": "https://github.com/anaf-4/swgame-launcher/releases/download/v2.3.4/SWGame-Setup.exe",
-  "setupSha256": "d2f5d6b423817a3ef2db55833446ba7a223fe72825e3446075884d290aa7c813"
+  "version": "2.3.5",
+  "url": "https://github.com/anaf-4/swgame-launcher/releases/download/v2.3.5/SWGame-Launcher.exe",
+  "sha256": "17ce97c2a3c8827049450ffcc5e629d4b8a2d8d1a40b78638c3ebefe13903b33",
+  "setup": "https://github.com/anaf-4/swgame-launcher/releases/download/v2.3.5/SWGame-Setup.exe",
+  "setupSha256": "6583c6b72fa42d62c1232fde886af8348a95b7581ab3d55fb013fd0f98ccdcc5"
 }
